@@ -9,8 +9,13 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "dompurify": "^3.3.1",
+    "jsdom": "^27.0.1",
+    "next": "14.2.33",
     "react": "^18",
     "react-dom": "^18",
-    "next": "14.2.33"
+    "remark": "^15.0.1",
+    "remark-html": "^16.0.1",
+    "winston": "^3.19.0"
   }
 }
